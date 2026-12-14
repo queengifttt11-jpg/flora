@@ -1,0 +1,1627 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>HAPPY BIRTHDAY SAYANG ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700&family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+/* =====================================================
+   HAPPY BIRTHDAY MY FUTURE HUSBAND
+   PINK THEME + PIN CARD + PORTRAIT GALLERY
+===================================================== */
+
+:root {
+    --pink: #f8c9d9;
+    --pink-dark: #c87599;
+    --pink-light: #fff7fb;
+    --text: #704b5d;
+    --border: #f3c3d5;
+}
+
+/* RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-height: 100vh;
+    background: #f6d9e5;
+    font-family: 'Fredoka', sans-serif;
+    color: var(--text);
+    overflow-x: hidden;
+}
+
+/* BACKGROUND */
+
+.app {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+
+    background:
+        linear-gradient(
+            rgba(255, 239, 248, .72),
+            rgba(255, 239, 248, .72)
+        ),
+        url("background.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+/* CONTAINER */
+
+.phone {
+    width: 100%;
+    max-width: 360px;
+    min-height: 500px;
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    overflow: hidden;
+    position: relative;
+    box-shadow: none;
+}
+
+/* HALAMAN */
+
+.page {
+    display: none;
+    width: 100%;
+    min-height: 500px;
+    padding: 14px 18px;
+    text-align: center;
+    position: relative;
+    animation: fade .45s ease;
+}
+
+.page.active {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.content {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+}
+
+/* PAGE 1 PASSWORD */
+
+#page1 {
+    background: rgba(255, 247, 251, .94);
+    border: 3px solid var(--border);
+    border-radius: 28px;
+    height: 500px;
+    min-height: 500px;
+
+    box-shadow:
+        0 15px 45px rgba(170, 90, 120, .15);
+}
+
+/* PAGE TRANSPARAN */
+
+#page2,
+#page3,
+#page4,
+#page5,
+#page6,
+#page7,
+#page8 {
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+}
+
+/* ANIMASI */
+
+@keyframes fade {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* HIASAN BACKGROUND */
+
+.bg {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+    opacity: .7;
+    z-index: 0;
+}
+
+.bg span {
+    position: absolute;
+    color: #f4c5d8;
+    font-size: 24px;
+    animation: float 5s ease-in-out infinite;
+}
+
+.bg span:nth-child(1) {
+    top: 8%;
+    left: 8%;
+}
+
+.bg span:nth-child(2) {
+    top: 20%;
+    right: 8%;
+    animation-delay: 1s;
+}
+
+.bg span:nth-child(3) {
+    top: 45%;
+    left: 5%;
+    animation-delay: 2s;
+}
+
+.bg span:nth-child(4) {
+    top: 60%;
+    right: 5%;
+    animation-delay: .5s;
+}
+
+.bg span:nth-child(5) {
+    bottom: 10%;
+    left: 12%;
+    animation-delay: 1.5s;
+}
+
+.bg span:nth-child(6) {
+    bottom: 18%;
+    right: 15%;
+    animation-delay: 2.5s;
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0) rotate(-5deg);
+    }
+
+    50% {
+        transform: translateY(-12px) rotate(5deg);
+    }
+}
+
+/* TEKS */
+
+h1, h2, h3, p {
+    margin-top: 0;
+}
+
+h1 {
+    font-size: 26px;
+    line-height: 1.15;
+    color: var(--pink-dark);
+    margin-bottom: 8px;
+}
+
+h2 {
+    font-size: 22px;
+    line-height: 1.25;
+    margin-bottom: 10px;
+}
+
+p {
+    font-size: 15px;
+    line-height: 1.5;
+    margin-bottom: 10px;
+}
+
+.small {
+    font-size: 13px;
+    opacity: .75;
+}
+
+/* FOTO */
+
+.photo {
+    width: 100%;
+    height: 125px;
+    object-fit: cover;
+    border-radius: 18px;
+    border: 4px solid white;
+
+    box-shadow:
+        0 8px 20px rgba(190, 110, 140, .12);
+
+    margin-bottom: 10px;
+}
+
+.character {
+    width: 150px;
+    height: 150px;
+    object-fit: contain;
+    margin: 10px auto;
+    display: block;
+}
+
+/* BUTTON */
+
+.btn {
+    background: #f8c5d8;
+    color: #9b5d79;
+    border: 2px solid #efb3ca;
+    border-radius: 30px;
+    padding: 10px 20px;
+    font-family: 'Fredoka', sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+
+    box-shadow:
+        0 5px 12px rgba(190, 110, 140, .1);
+
+    transition: .2s;
+    margin: 4px;
+    cursor: pointer;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    background: #f4b7ce;
+}
+
+.btn:active {
+    transform: scale(.96);
+}
+
+.btn.white {
+    background: white;
+    border-color: #f3d1df;
+}
+
+/* PASSWORD */
+
+.password-title {
+    margin-top: 2px;
+}
+
+.password-title h1 {
+    font-size: 23px;
+    line-height: 1.15;
+    margin-bottom: 6px;
+}
+
+.password-title p {
+    font-size: 14px;
+    line-height: 1.4;
+    margin-bottom: 8px;
+}
+
+/* PASSWORD BULATAN */
+
+.pass-display {
+    font-size: 19px;
+    letter-spacing: 6px;
+    color: #d07c9e;
+    height: 25px;
+    margin: 4px 0 12px;
+}
+
+/* KEYPAD */
+
+.keypad {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    max-width: 300px;
+    margin: auto;
+}
+
+.key {
+    height: 43px;
+    border-radius: 13px;
+    background: #fff;
+    border: 2px solid #f4d5e1;
+    color: #9a637b;
+    font-family: 'Fredoka', sans-serif;
+    font-size: 18px;
+
+    box-shadow:
+        0 4px 8px rgba(180, 100, 130, .05);
+
+    transition: .15s;
+    cursor: pointer;
+}
+
+.key:hover {
+    background: #fff0f6;
+}
+
+.key:active {
+    transform: scale(.94);
+    background: #f8d4e2;
+}
+
+/* HINT */
+
+.hint {
+    margin-top: 12px;
+    font-size: 13px;
+    color: #bd7c99;
+}
+
+/* OPTIONS */
+
+.options {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 6px;
+    margin-top: 14px;
+}
+
+.options .btn {
+    font-size: 13px;
+    padding: 10px 14px;
+}
+
+/* MESSAGE */
+
+.message-box {
+    background: rgba(255, 255, 255, .72);
+    border: 2px solid #f4d2df;
+    border-radius: 22px;
+    padding: 18px 16px;
+    text-align: left;
+
+    box-shadow:
+        0 8px 20px rgba(180, 100, 130, .06);
+
+    margin-top: 12px;
+    max-height: 310px;
+    overflow-y: auto;
+}
+
+.message-box p {
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 14px;
+}
+
+.message-box p:last-child {
+    margin-bottom: 0;
+}
+
+/* LONG TEXT */
+
+.long-text {
+    max-height: 390px;
+}
+
+.long-text p {
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* LOVE BERTERBANGAN */
+
+.heart {
+    position: fixed;
+    bottom: -40px;
+    left: 0;
+    font-size: 20px;
+    pointer-events: none;
+    z-index: 999;
+
+    animation: loveFloat 5s ease-in forwards;
+
+    filter:
+        drop-shadow(0 3px 5px rgba(220, 120, 160, .15));
+}
+
+@keyframes loveFloat {
+    0% {
+        transform: translateY(0) translateX(0) rotate(0deg) scale(.5);
+        opacity: 0;
+    }
+
+    15% {
+        opacity: 1;
+        transform: translateY(-80px) translateX(5px) rotate(-10deg) scale(1);
+    }
+
+    40% {
+        transform: translateY(-280px) translateX(-25px) rotate(15deg) scale(1.1);
+    }
+
+    70% {
+        transform: translateY(-500px) translateX(25px) rotate(-15deg) scale(.9);
+        opacity: .9;
+    }
+
+    100% {
+        transform: translateY(-850px) translateX(-10px) rotate(25deg) scale(.7);
+        opacity: 0;
+    }
+}
+
+/* MUSIK */
+
+.music-btn {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    background: #e89bb9;
+    color: white;
+    font-size: 23px;
+    z-index: 99;
+
+    box-shadow:
+        0 5px 20px rgba(200, 100, 140, .25);
+
+    display: none;
+    cursor: pointer;
+    border: none;
+}
+
+.music-btn.show {
+    display: block;
+}
+
+.music-btn.playing {
+    animation: spin 3s linear infinite;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* ===============================
+   PAGE 8 - GALERI FOTO PORTRAIT
+================================ */
+
+.gallery-title {
+    color: #c87599;
+    margin-top: 10px;
+}
+
+.gallery-subtitle {
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+.gallery-container {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    border-radius: 20px;
+    touch-action: pan-y;
+    user-select: none;
+}
+
+.gallery-track {
+    display: flex;
+    transition: transform .45s ease;
+    will-change: transform;
+}
+
+.gallery-slide {
+    flex: 0 0 100%;
+    width: 100%;
+    padding: 5px;
+}
+
+.gallery-slide img {
+    width: 100%;
+    height: 330px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 20px;
+    border: 4px solid white;
+
+    box-shadow:
+        0 8px 20px rgba(190, 110, 140, .15);
+
+    display: block;
+    pointer-events: none;
+}
+
+.gallery-caption {
+    font-size: 14px;
+    margin-top: 10px;
+    color: #bd7c99;
+}
+
+/* GALERI NAVIGASI */
+
+.gallery-navigation {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 18px;
+    margin-top: 12px;
+}
+
+.gallery-arrow {
+    width: 38px;
+    height: 38px;
+    border: 2px solid #efb3ca;
+    background: #fff;
+    color: #c87599;
+    border-radius: 50%;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.gallery-arrow:active {
+    transform: scale(.9);
+}
+
+.gallery-dots {
+    display: flex;
+    gap: 8px;
+    justify-content: center;
+    align-items: center;
+}
+
+.gallery-dot {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: #e9b8cb;
+    transition: .3s;
+}
+
+.gallery-dot.active {
+    width: 23px;
+    border-radius: 20px;
+    background: #c87599;
+}
+
+.gallery-counter {
+    font-size: 12px;
+    color: #bd7c99;
+    margin-top: 8px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 500px) {
+
+    .app {
+        padding: 0;
+    }
+
+    .phone {
+        width: 100%;
+        max-width: 360px;
+        min-height: 500px;
+    }
+
+    #page1 {
+        height: 500px;
+        min-height: 500px;
+        border-radius: 28px;
+    }
+
+    #page2,
+    #page3,
+    #page4,
+    #page5,
+    #page6,
+    #page7,
+    #page8 {
+        min-height: 500px;
+        padding: 14px 18px;
+    }
+
+    .photo {
+        height: 125px;
+    }
+
+    h1 {
+        font-size: 23px;
+    }
+
+    .message-box {
+        padding: 18px 16px;
+    }
+
+    .gallery-slide img {
+        height: 330px;
+    }
+}
+
+/* HP KECIL */
+
+@media (max-width: 380px) {
+
+    .phone {
+        max-width: 340px;
+    }
+
+    #page1 {
+        height: 500px;
+        min-height: 500px;
+    }
+
+    .page {
+        padding: 12px 14px;
+    }
+
+    .photo {
+        height: 115px;
+    }
+
+    .keypad {
+        gap: 7px;
+    }
+
+    .key {
+        height: 40px;
+        font-size: 17px;
+    }
+
+    .gallery-slide img {
+        height: 310px;
+    }
+}
+
+/* FOTO PASSWORD */
+
+#page1 .photo {
+    display: block;
+    width: 85px;
+    height: 85px;
+    object-fit: contain;
+    margin: 10px auto 12px;
+    border: none !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    background: transparent !important;
+    padding: 0 !important;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="app">
+<div class="phone">
+
+<!-- BACKGROUND HIASAN -->
+
+<div class="bg">
+    <span>♡</span>
+    <span>✦</span>
+    <span>♡</span>
+    <span>✧</span>
+    <span>♡</span>
+    <span>✦</span>
+</div>
+
+<!-- ================= PAGE 1 ================= -->
+<!-- PASSWORD -->
+
+<section class="page active" id="page1">
+
+<div class="content">
+
+    <div class="password-title">
+
+        <h1>
+            Helloww sayanggg! >< ❤️
+        </h1>
+
+        <p>
+            Ayo masukkan passwordnya dulu hihihi 😽
+        </p>
+
+        <p style="font-size:13px;">
+            This little surprise is specially made for you,
+            my future husband.
+            Muhd Aniq Qawiem ❤️
+        </p>
+
+    </div>
+
+    <img src="icon6.webp" class="photo" alt="Cute character">
+
+    <div class="pass-display" id="passDisplay">
+        ♡♡♡♡
+    </div>
+
+    <div class="keypad">
+
+        <button class="key" onclick="pressKey('1')">1</button>
+        <button class="key" onclick="pressKey('2')">2</button>
+        <button class="key" onclick="pressKey('3')">3</button>
+
+        <button class="key" onclick="pressKey('4')">4</button>
+        <button class="key" onclick="pressKey('5')">5</button>
+        <button class="key" onclick="pressKey('6')">6</button>
+
+        <button class="key" onclick="pressKey('7')">7</button>
+        <button class="key" onclick="pressKey('8')">8</button>
+        <button class="key" onclick="pressKey('9')">9</button>
+
+        <button class="key" onclick="deleteKey()">⌫</button>
+        <button class="key" onclick="pressKey('0')">0</button>
+        <button class="key" onclick="clearPassword()">C</button>
+
+    </div>
+
+    <p class="hint">
+        Hint: tanggal yang punya cerita tentang kita.
+        10 august 2026 ❤️
+    </p>
+
+</div>
+</section>
+
+<!-- ================= PAGE 2 ================= -->
+<!-- WELCOME -->
+
+<section class="page" id="page2">
+
+<div class="content">
+
+    <img src="icon1.webp" class="character" alt="Cute character">
+
+    <h1 style="color:#333;">
+        Yeyyyy!! ❤️
+    </h1>
+
+    <h2>
+        Welcome to your special birthday surprise, my love! ><
+    </h2>
+
+    <p>
+        Happy birthday to my favourite person! ❤️
+    </p>
+
+    <p>
+        Sebelum lanjut, jangan lupa senyum dulu yaa.
+        Aku mau lihat senyum lelaki kesayangan aku hari ini.
+        Hehehe 😽
+    </p>
+
+    <button class="btn" onclick="nextPage(3)">
+        next surprise ❤️
+    </button>
+
+</div>
+</section>
+
+<!-- ================= PAGE 3 ================= -->
+<!-- QUESTION -->
+
+<section class="page" id="page3">
+
+<div class="content">
+
+    <img src="icon2.webp" class="character" alt="Cute character">
+
+    <h2>
+        Hayyyy sayanggg!
+    </h2>
+
+    <p>
+        Are you happy with this little surprise?
+    </p>
+
+    <p>
+        Pilihan jawapannya:
+    </p>
+
+    <div class="options">
+
+        <button class="btn" onclick="answerYes()">
+            YES, OF COURSE! I'M HAPPY! ❤️
+        </button>
+
+        <button class="btn white" onclick="answerMore()">
+            NO, I WANT MORE KISSES! 😽
+        </button>
+
+    </div>
+
+    <p class="small" id="answerText"></p>
+
+</div>
+</section>
+
+<!-- ================= PAGE 4 ================= -->
+<!-- WHY I'M LUCKY -->
+
+<section class="page" id="page4">
+
+<div class="content">
+
+    <img src="icon3.webp" class="character" alt="Cute character">
+
+    <h1>
+        Why I'm Lucky to Have You 🥺
+    </h1>
+
+    <div class="message-box">
+
+        <p>
+            Sayang, tahu tak kenapa aku rasa sangat beruntung
+            dipertemukan dengan kamu?
+        </p>
+
+        <p>
+            Sebab daripada ramai orang yang ada di dunia ini,
+            aku dipertemukan dengan seseorang yang buat aku
+            rasa disayangi.
+        </p>
+
+        <p>
+            Seseorang yang boleh jadi tempat aku bercerita,
+            ketawa, mengadu dan berkongsi segala hal.
+        </p>
+
+        <p>
+            Aku mungkin tidak selalu sempurna, begitu juga
+            hubungan kita. Tapi aku bersyukur kerana kita
+            masih memilih untuk saling memahami dan bertahan.
+        </p>
+
+        <p>
+            Kalau ditanya apa salah satu perkara paling indah
+            yang pernah berlaku dalam hidup aku, jawapannya
+            ialah dipertemukan dengan kamu. ❤️
+        </p>
+
+    </div>
+
+    <button class="btn" onclick="nextPage(5)">
+        next surprise ❤️
+    </button>
+
+</div>
+</section>
+
+<!-- ================= PAGE 5 ================= -->
+<!-- MESSAGE FROM HEART -->
+
+<section class="page" id="page5">
+
+<div class="content">
+
+    <img src="icon4.webp" class="character" alt="Cute character">
+
+    <h1>
+        A Message From My Heart 💌
+    </h1>
+
+    <div class="message-box">
+
+        <p><b>My future husband,</b></p>
+
+        <p>
+            Terima kasih sebab hadir dalam hidup aku.
+        </p>
+
+        <p>
+            Terima kasih sebab menjadi diri kamu sendiri,
+            sebab berusaha untuk kita, sebab menerima
+            kekurangan aku dan sebab tetap memilih untuk
+            berada di sisi aku.
+        </p>
+
+        <p>
+            Aku tidak tahu bagaimana perjalanan hidup kita
+            selepas ini. Mungkin ada hari yang mudah,
+            mungkin ada hari yang menguji kesabaran kita.
+        </p>
+
+        <p>
+            Tapi satu perkara yang aku harapkan, semoga kita
+            tidak pernah berhenti memilih satu sama lain.
+        </p>
+
+        <p>
+            Aku tidak mencari lelaki yang sempurna.
+            Aku cuma mahu lelaki yang mahu belajar,
+            berubah dan membina kehidupan bersama aku.
+        </p>
+
+        <p>
+            Dan aku harap lelaki itu akan sentiasa menjadi kamu.
+        </p>
+
+        <p>
+            Aku beruntung bukan sebab aku memiliki seseorang
+            yang sempurna, tetapi sebab aku memiliki seseorang
+            yang begitu berharga dalam hidup aku.
+        </p>
+
+        <p>
+            I am so lucky to have you, sayang. ❤️
+        </p>
+
+    </div>
+
+    <button class="btn" onclick="nextPage(6)">
+        next surprise 💗
+    </button>
+
+</div>
+</section>
+
+<!-- ================= PAGE 6 ================= -->
+<!-- HAPPY BIRTHDAY -->
+
+<section class="page" id="page6">
+
+<div class="content">
+
+    <img src="icon5.webp" class="character" alt="Cute character">
+
+    <h1>
+        HAPPY BIRTHDAY,<br>
+        MY FUTURE HUSBAND 🎂
+    </h1>
+
+    <h2>
+        HAPPY BIRTHDAY, MY LOVE! ❤️
+    </h2>
+
+    <div class="message-box">
+
+        <p>
+            Semoga panjang umur, dimurahkan rezeki,
+            diberikan kesihatan yang baik dan dipermudahkan
+            segala urusan.
+        </p>
+
+        <p>
+            Semoga segala impian yang kamu simpan satu per
+            satu menjadi kenyataan.
+        </p>
+
+        <p>
+            Aku doakan semoga langkah kamu sentiasa
+            dipermudahkan, hati kamu sentiasa tenang dan
+            kehidupan kamu dipenuhi perkara-perkara yang baik.
+        </p>
+
+        <p>
+            I hope you always find reasons to smile,
+            even on your hardest days.
+        </p>
+
+        <p>
+            And please remember, you don't have to face
+            everything alone. Selagi Tuhan mengizinkan kita
+            bersama, aku mahu menjadi orang yang sentiasa
+            menyokong kamu.
+        </p>
+
+        <p>
+            Terima kasih kerana menjadi seseorang yang
+            sangat bermakna dalam hidup aku.
+        </p>
+
+        <p>
+            I don't know what the future holds,
+            but I hope I get to spend it with you.
+        </p>
+
+        <p>
+            One day, I hope I can celebrate every birthday
+            of yours right beside you, not just through
+            a little surprise on a screen.
+        </p>
+
+        <p>
+            I love you, my future husband.
+        </p>
+
+        <p>
+            <i>
+                You're my favourite person, my answered prayer
+                and the person I'm grateful to have met.
+            </i> ❤️
+        </p>
+
+        <p style="text-align:center;">
+            Forever yours. 💍
+        </p>
+
+    </div>
+
+    <button class="btn" onclick="nextPage(7)">
+        next surprise 💗
+    </button>
+
+</div>
+</section>
+
+<!-- ================= PAGE 7 ================= -->
+<!-- LONG TEXT -->
+
+<section class="page" id="page7">
+
+<div class="content">
+
+    <img src="icon7.webp" class="character" alt="Cute character">
+
+    <h1>
+        A Letter For You 💌
+    </h1>
+
+    <div class="message-box long-text">
+
+        <p>
+            <b>Happy birthday, bakal suamiku. ❤️</b>
+        </p>
+
+        <p>
+            Aku tahu tidak semua hari dalam hidup kamu mudah,
+            dan aku tahu ada rindu yang tidak akan pernah
+            benar-benar hilang, terutama untuk ayah.
+            Kalau hari ini ada sedikit rasa sedih di sebalik
+            senyuman kamu, tidak mengapa sayang.
+            Semoga Tuhan sentiasa memberikan kamu kekuatan
+            dan kebahagiaan.
+        </p>
+
+        <p>
+            Aku mungkin tidak mampu menggantikan sesiapa
+            yang pernah kamu kehilangan, tetapi aku berharap
+            aku boleh menjadi seseorang yang selalu ada
+            untuk kamu.
+        </p>
+
+        <p>
+            Terima kasih kerana hadir dalam hidup aku.
+            Aku bangga dengan lelaki yang kamu jadi hari ini.
+            Semoga segala impian kamu tercapai dan semoga
+            suatu hari nanti aku dapat menyambut setiap
+            hari lahir kamu di sisi sebagai isteri kamu.
+        </p>
+
+        <p>
+            I love you, sayang. I'm so lucky to have found you. ❤️
+        </p>
+
+        <p style="text-align:center; margin-top:25px;">
+            <b>MUHD ANIQ QAWIEM 💍❤️</b>
+        </p>
+
+    </div>
+
+    <button class="btn" onclick="nextPage(8)">
+        our little memories 📸
+    </button>
+
+</div>
+</section>
+
+<!-- ================= PAGE 8 ================= -->
+<!-- 4 FOTO PORTRAIT SWIPE -->
+
+<section class="page" id="page8">
+
+<div class="content">
+
+    <img src="icon1.webp"
+         style="width:85px;height:85px;object-fit:contain;margin:0 auto 5px;"
+         alt="Cute character">>
+
+    <p class="gallery-subtitle">
+        A little collection of moments with you.
+    </p>
+
+    <div class="gallery-container" id="gallery">
+
+        <div class="gallery-track" id="galleryTrack">
+
+            <!-- FOTO 1 -->
+            <div class="gallery-slide">
+                <img src="foto1.jpg" alt="Our memory 1">
+            </div>
+
+            <!-- FOTO 2 -->
+            <div class="gallery-slide">
+                <img src="foto2.jpg" alt="Our memory 2">
+            </div>
+
+            <!-- FOTO 3 -->
+            <div class="gallery-slide">
+                <img src="foto3.jpg" alt="Our memory 3">
+            </div>
+
+            <!-- FOTO 4 -->
+            <div class="gallery-slide">
+                <img src="foto4.jpg" alt="Our memory 4">
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- NAVIGASI FOTO -->
+
+    <div class="gallery-navigation">
+
+        <button class="gallery-arrow"
+                onclick="changeGallery(-1)"
+                aria-label="Foto sebelumnya">
+            ❮
+        </button>
+
+        <div class="gallery-dots">
+
+            <span class="gallery-dot active"></span>
+            <span class="gallery-dot"></span>
+            <span class="gallery-dot"></span>
+            <span class="gallery-dot"></span>
+
+        </div>
+
+        <button class="gallery-arrow"
+                onclick="changeGallery(1)"
+                aria-label="Foto selanjutnya">
+            ❯
+        </button>
+
+    </div>
+
+    <p class="small">
+        Swipe left or right to see our pictures. ♡
+    </p>
+
+    <button class="btn" onclick="location.reload()">
+        replay ♡
+    </button>
+
+</div>
+</section>
+
+</div>
+</div>
+
+<!-- ================= MUSIK ================= -->
+
+<audio id="music" loop preload="auto">
+    <source src="musik.mp3" type="audio/mpeg">
+</audio>
+
+<button class="music-btn"
+        id="musicBtn"
+        onclick="toggleMusic()">
+    ♪
+</button>
+
+<script>
+
+/* ===============================
+   PENGATURAN WEBSITE
+================================ */
+
+let currentPage = 1;
+let password = "";
+
+/* GANTI PASSWORD DI SINI */
+
+const correctPassword = "1512";
+
+const music = document.getElementById("music");
+const musicBtn = document.getElementById("musicBtn");
+
+/* ===============================
+   PINDAH HALAMAN
+================================ */
+
+function nextPage(page) {
+
+    document.querySelectorAll(".page").forEach(p => {
+        p.classList.remove("active");
+    });
+
+    document.getElementById("page" + page).classList.add("active");
+
+    currentPage = page;
+
+    if (page > 1) {
+        musicBtn.classList.add("show");
+    }
+
+    window.scrollTo(0, 0);
+
+    if (
+        page === 2 ||
+        page === 3 ||
+        page === 4 ||
+        page === 5 ||
+        page === 6 ||
+        page === 7 ||
+        page === 8
+    ) {
+        createHearts();
+    }
+
+    if (page === 8) {
+        updateGallery();
+    }
+}
+
+/* ===============================
+   PASSWORD
+================================ */
+
+function pressKey(num) {
+
+    if (password.length >= 4) return;
+
+    password += num;
+
+    updatePasswordDisplay();
+
+    if (password.length === 4) {
+
+        setTimeout(() => {
+
+            if (password === correctPassword) {
+
+                nextPage(2);
+                startMusic();
+                createHearts();
+
+            } else {
+
+                alert("Wrong password, sayang! 😭 Coba lagi yaa!");
+
+                password = "";
+
+                updatePasswordDisplay();
+
+            }
+
+        }, 300);
+
+    }
+
+}
+
+function deleteKey() {
+
+    password = password.slice(0, -1);
+
+    updatePasswordDisplay();
+
+}
+
+function clearPassword() {
+
+    password = "";
+
+    updatePasswordDisplay();
+
+}
+
+function updatePasswordDisplay() {
+
+    document.getElementById("passDisplay").textContent =
+        "●".repeat(password.length) +
+        "♡".repeat(4 - password.length);
+
+}
+
+/* ===============================
+   JAWABAN QUESTION
+================================ */
+
+function answerYes() {
+
+    document.getElementById("answerText").textContent =
+        "Yeyyyy! I'm so happy that you are happy! I love you sayanggg! ❤️";
+
+    setTimeout(() => {
+        nextPage(4);
+    }, 1800);
+
+}
+
+function answerMore() {
+
+    document.getElementById("answerText").textContent =
+        "Hehehe sini aku bagi banyak-banyak kisses! Muahhh 😽💋";
+
+    createHearts();
+
+    setTimeout(() => {
+        nextPage(4);
+    }, 2200);
+
+}
+
+/* ===============================
+   MUSIK
+================================ */
+
+function startMusic() {
+
+    music.play().then(() => {
+
+        musicBtn.classList.add("playing");
+
+    }).catch(() => {
+
+        console.log("Autoplay diblokir browser.");
+
+    });
+
+}
+
+function toggleMusic() {
+
+    if (music.paused) {
+
+        startMusic();
+
+    } else {
+
+        music.pause();
+
+        musicBtn.classList.remove("playing");
+
+    }
+
+}
+
+/* AUTOPLAY */
+
+window.addEventListener("load", () => {
+
+    music.volume = 0.7;
+
+    startMusic();
+
+});
+
+/* MUSIK SETELAH INTERAKSI */
+
+document.addEventListener("click", () => {
+
+    if (currentPage > 1 && music.paused) {
+        startMusic();
+    }
+
+}, { once: true });
+
+document.addEventListener("touchstart", () => {
+
+    if (currentPage > 1 && music.paused) {
+        startMusic();
+    }
+
+}, { once: true });
+
+/* ===============================
+   LOVE BERTERBANGAN
+================================ */
+
+function createHearts() {
+
+    const hearts = ["💗", "♥︎", "♡", "♡", "💖"];
+
+    for (let i = 0; i < 18; i++) {
+
+        setTimeout(() => {
+
+            const heart = document.createElement("div");
+
+            heart.className = "heart";
+
+            heart.textContent =
+                hearts[Math.floor(Math.random() * hearts.length)];
+
+            heart.style.left = (Math.random() * 100) + "vw";
+
+            heart.style.fontSize =
+                (14 + Math.random() * 16) + "px";
+
+            heart.style.animationDuration =
+                (4 + Math.random() * 3) + "s";
+
+            heart.style.animationDelay =
+                (Math.random() * .5) + "s";
+
+            document.body.appendChild(heart);
+
+            setTimeout(() => {
+                heart.remove();
+            }, 8000);
+
+        }, i * 180);
+
+    }
+
+}
+
+/* LOVE MUNCUL SETIAP BEBERAPA DETIK */
+
+setInterval(() => {
+
+    if (currentPage > 1) {
+        createHearts();
+    }
+
+}, 9000);
+
+/* ===============================
+   GALERI 4 FOTO PORTRAIT
+================================ */
+
+let galleryIndex = 0;
+
+const totalGallery = 4;
+
+const galleryTrack = document.getElementById("galleryTrack");
+
+const galleryContainer = document.getElementById("gallery");
+
+/* UPDATE FOTO */
+
+function updateGallery() {
+
+    galleryTrack.style.transform =
+        `translateX(-${galleryIndex * 100}%)`;
+
+    document.querySelectorAll(".gallery-dot").forEach((dot, index) => {
+
+        dot.classList.toggle("active", index === galleryIndex);
+
+    });
+
+    document.getElementById("galleryCounter").textContent =
+        `${galleryIndex + 1} / ${totalGallery}`;
+
+}
+
+/* GANTI FOTO */
+
+function changeGallery(direction) {
+
+    galleryIndex += direction;
+
+    if (galleryIndex < 0) {
+        galleryIndex = totalGallery - 1;
+    }
+
+    if (galleryIndex >= totalGallery) {
+        galleryIndex = 0;
+    }
+
+    updateGallery();
+
+    createHearts();
+
+}
+
+/* ===============================
+   SWIPE TOUCH HP
+================================ */
+
+let touchStartX = 0;
+let touchEndX = 0;
+
+galleryContainer.addEventListener("touchstart", (e) => {
+
+    touchStartX = e.changedTouches[0].screenX;
+
+}, { passive: true });
+
+galleryContainer.addEventListener("touchend", (e) => {
+
+    touchEndX = e.changedTouches[0].screenX;
+
+    handleSwipe();
+
+}, { passive: true });
+
+function handleSwipe() {
+
+    const distance = touchStartX - touchEndX;
+
+    if (Math.abs(distance) < 45) return;
+
+    if (distance > 0) {
+
+        changeGallery(1);
+
+    } else {
+
+        changeGallery(-1);
+
+    }
+
+}
+
+/* ===============================
+   SWIPE MOUSE / LAPTOP
+================================ */
+
+let mouseStartX = 0;
+let mouseDown = false;
+
+galleryContainer.addEventListener("mousedown", (e) => {
+
+    mouseDown = true;
+
+    mouseStartX = e.clientX;
+
+});
+
+galleryContainer.addEventListener("mouseup", (e) => {
+
+    if (!mouseDown) return;
+
+    const distance = mouseStartX - e.clientX;
+
+    if (Math.abs(distance) > 45) {
+
+        if (distance > 0) {
+            changeGallery(1);
+        } else {
+            changeGallery(-1);
+        }
+
+    }
+
+    mouseDown = false;
+
+});
+
+galleryContainer.addEventListener("mouseleave", () => {
+
+    mouseDown = false;
+
+});
+
+/* DOT BISA DIKLIK */
+
+document.querySelectorAll(".gallery-dot").forEach((dot, index) => {
+
+    dot.addEventListener("click", () => {
+
+        galleryIndex = index;
+
+        updateGallery();
+
+    });
+
+});
+
+</script>
+
+</body>
+</html>
